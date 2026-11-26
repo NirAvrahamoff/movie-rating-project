@@ -107,4 +107,4 @@ Python, pandas, NumPy, scikit-learn, Matplotlib, Flask, gunicorn, Render, Beauti
 
 ## Credits
 
-Built by Nir Avrahamoff and Itamar Rot for the Data Mining and Machine Learning courses at Ariel University. Revised in 2026 by Nir Avrahamoff after the course review. Claude (Anthropic) was used for code review, debugging and the revision.
+Built by Nir Avrahamoff and Itamar Rot for the Data Mining and Machine Learning courses at Ariel University. Revised in 2026 by Nir Avrahamoff after the course review. 
